@@ -1,0 +1,2 @@
+# EOS
+Epistemic Operating System
